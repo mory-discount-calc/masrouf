@@ -1,6 +1,6 @@
 /* Masroof — service worker
    Bump CACHE when index.html changes. */
-const CACHE = 'masrouf-v3';
+const CACHE = 'masrouf-v4';
 const ASSETS = ['./', './index.html', './manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
