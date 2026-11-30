@@ -1,7 +1,7 @@
 /* Masroof — service worker
    Bump CACHE when index.html changes.
    Pages: cache first (opens instantly), refreshed in the background; the new version shows on the next open. */
-const CACHE = 'masrouf-v16';
+const CACHE = 'masrouf-v17';
 const PREFIX = 'masrouf-';
 const ASSETS = ['./', './index.html', './manifest.webmanifest'];
 
